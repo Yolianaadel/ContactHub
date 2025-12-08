@@ -1,0 +1,376 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Background Gradient - تم تعديل الألوان لتطابق اللقطة */
+.bg-gradient {
+    background: linear-gradient(180deg, #fbfdff 0%, #f4f7fb 45%, #f7fbf9 100%);
+    min-height: 100vh;
+}
+
+/* Logo Icon - تصميم مخصص (بنفسجي لامع) */
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+    color: white;
+    border-radius: 12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow: 0 12px 30px rgba(124,58,237,0.12);
+}
+
+/* Profile Avatar - حجم ثابت */
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+}
+
+/* Stat Icons - Gradients محدثة */
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    color: white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.05rem;
+}
+
+.stat-icon-blue {
+    background: linear-gradient(135deg, #2b6fd3 0%, #60a5fa 100%);
+    box-shadow: 0 14px 30px rgba(37,99,235,0.12);
+}
+
+.stat-icon-amber {
+    background: linear-gradient(135deg, #ffb74d 0%, #fb923c 100%);
+    box-shadow: 0 14px 30px rgba(251,146,60,0.12);
+}
+
+.stat-icon-rose {
+    background: linear-gradient(135deg, #ff7a9a 0%, #f43f5e 100%);
+    box-shadow: 0 14px 30px rgba(244,63,94,0.12);
+}
+
+/* Search Icon Position */
+.search-icon {
+    left: 1.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+}
+
+/* Sidebar Icons */
+.sidebar-icon {
+    width: 36px;
+    height: 36px;
+    color: white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.sidebar-icon-amber {
+    background: linear-gradient(135deg, #ffb74d 0%, #fb923c 100%);
+    box-shadow: 0 10px 24px rgba(251,146,60,0.12);
+}
+
+.sidebar-icon-rose {
+    background: linear-gradient(135deg, #ff7a9a 0%, #f43f5e 100%);
+    box-shadow: 0 10px 24px rgba(244,63,94,0.12);
+}
+
+.sidebar-content {
+    max-height: 320px;
+    overflow-y: auto;
+}
+
+/* Contact Card */
+.contact-card {
+    background: white;
+    border-radius: 20px;
+    padding: 1.5rem;
+    border: none;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+    transition: all 0.3s;
+    position: relative;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 48px rgba(15, 23, 42, 0.10);
+}
+
+.contact-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #2b6fd3 0%, #60a5fa 100%);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.contact-avatar img {
+    border-radius: 16px;
+}
+
+/* Badges on Avatar */
+.avatar-badges {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.avatar-badge {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+    font-size: 0.75rem;
+}
+
+.avatar-badge-favorite {
+    background: #ffb74d; /* amber */
+    color: white;
+    box-shadow: 0 6px 18px rgba(251,146,60,0.12);
+}
+
+.avatar-badge-emergency {
+    background: #ff7a9a; /* rose */
+    color: white;
+    box-shadow: 0 6px 18px rgba(244,63,94,0.12);
+}
+
+.contact-name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #0f1724;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info {
+    font-size: 0.875rem;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info i {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 0.875rem;
+}
+
+.contact-info .icon-phone {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.contact-info .icon-email {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.contact-info .icon-location {
+    background: #d1fae5;
+    color: #059669;
+}
+
+/* Group Badges */
+.contact-group {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.group-family { background: #fef3c7; color: #92400e; }
+.group-friends { background: #dbeafe; color: #1e40af; }
+.group-work { background: #fce7f3; color: #9f1239; }
+.group-school { background: #dcfce7; color: #166534; }
+.group-other { background: #f3f4f6; color: #374151; }
+
+/* Custom Badges */
+.badge-favorite {
+    background: #fff7ed;
+    color: #b45309;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    display: inline-block;
+    border: 1px solid rgba(181,83,9,0.06);
+}
+
+.badge-emergency {
+    background: #fff1f2;
+    color: #7f1d1d;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    display: inline-block;
+    border: 1px solid rgba(127,29,29,0.06);
+}
+
+/* Contact Actions */
+.contact-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.btn-contact-action {
+    flex: 1;
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.btn-call {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.btn-call:hover {
+    background: #bfdbfe;
+}
+
+.btn-edit {
+    background: #fff7ed;
+    color: #b45309;
+}
+
+.btn-edit:hover {
+    background: #fde68a;
+}
+
+.btn-delete {
+    background: #fff1f2;
+    color: #7f1d1d;
+}
+
+.btn-delete:hover {
+    background: #fecaca;
+}
+
+
+.btn-favorite.active { color: #f59e0b; } 
+.btn-emergency.active { color: #ef4444; } 
+
+
+/* Sidebar Contact */
+.sidebar-contact {
+    background: #fbfdff;
+    border-radius: 12px;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+    transition: all 0.2s;
+    cursor: pointer;
+    border: 1px solid rgba(15,23,36,0.03);
+}
+
+.sidebar-contact:hover {
+    background: #f8fafc;
+}
+
+.sidebar-contact:last-child {
+    margin-bottom: 0;
+}
+
+.sidebar-contact-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.sidebar-contact-avatar img {
+    border-radius: 8px;
+}
+
+.sidebar-contact-name {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #0f1724;
+}
+
+.sidebar-contact-phone {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.btn-quick-call {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: none;
+    background: #d1fae5;
+    color: #059669;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.btn-quick-call:hover {
+    background: #86efac;
+}
+
+/* Avatar Preview in Modal */
+.avatar-preview {
+    width: 96px;
+    height: 96px;
+    background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+    color: white;
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.25);
+}
+
+.avatar-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+}
