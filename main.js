@@ -458,7 +458,7 @@ function showContacts() {
 
         var heartIcon = '';
         if (contact.isEmergency) {
-            heartIcon = '<i class="fa-solid fa-heart-crack"></i>';
+            heartIcon = '<i class="fa-solid fa-heart-pulse"></i>';
         } else {
             heartIcon = '<i class="fa-solid fa-heart"></i>';
         }
